@@ -14,10 +14,16 @@ main {
   margin: auto;
   width: 85vw;
 }
-footer {
+/* Classes */
+
+.footer {
   margin-top: 0;
 }
-/* Classes */
+.footer-item {
+  display: flex;
+  flex-direction: column;
+  padding: 5vw;
+}
 .heading {
   display: flex;
   flex-wrap: wrap;
@@ -25,8 +31,9 @@ footer {
   margin: auto;
   justify-content: center;
   padding-top: 3vw;
+  color: #533223;
   & h1{
-    font-size: 5vw;
+    font-size: 8vw;
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   }
   & h2 {
@@ -54,4 +61,8 @@ footer {
 #heading-img {
   width: 30vw;
     border-radius: 50px;
+    margin: 5vw;
+}
+#location{
+    margin-bottom: 30vh;
 }
