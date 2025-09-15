@@ -46,6 +46,66 @@
         <p>
           Our Lavington location is open from 12 AM to 10 PM, Monday to Sunday. <br>Our Kilimani outlet operates from 8 AM to 11 PM, Monday to Sunday.
         </p>
+        <h2>Book a Table/ Make inquiry</h2>
+        <form action="mailto:kibetnat@gmail.com" method="post" id="contact-form">
+          <fieldset class="fieldset">
+            <legend>Contact Us</legend>
+            <label for="fname">First Name</label>
+            <br>
+                      <input
+            type="text"
+            name="firtsname"
+            id="firstname"
+            required
+            pattern="[A-Za-z]{3,}"
+            title="Please enter your First name"
+          />
+          <br>
+            <label for="sname">Surname</label>
+            <br>
+                      <input
+            type="text"
+            name="firtsname"
+            id="firstname"
+            required
+            pattern="[A-Za-z]{3,}"
+            title="Please enter your surname"
+          />
+          <br>
+                    <label for="email">Email</label>
+                    <br>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            title="Please enter a valid email"
+            autocomplete="on"
+            pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$"
+          />
+          <br>
+                    <label for="tek">Phone number</label>
+                    <br>
+          <input
+            type="text"
+            name="tel"
+            id="tel"
+            required
+            title="Please enter a valid phone number"
+            autocomplete="on"
+            pattern="[0-9+]{7,15}"
+          />
+          <br>
+          <!-- <label for="txt"></label> -->
+          <br />
+          <textarea name="Interests" id="Interests" style="width: 300px; height: 200px;"> Type as short message and our team will reach out to you as soon as possible
+        </textarea
+          >
+          <br />
+          <input class="btn" type="submit" value="Submit" />
+          </fieldset>
+
+        </form>
             <span id="location">
                 <h3>Brüdern – Lavington</h3> <br>
 10 Riverside Lane, Lavington, Nairobi, Kenya
